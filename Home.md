@@ -10,7 +10,7 @@ Hier zijn de schetsen van de verschillende paginastructuren:
 <img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/57f3a499-1422-4495-a63f-ad0f1cd6608b" width=40% height=40%>
 
 
-## Data model
+## Datamodel
 
 Hier het datamodel van deze paginastructuren:
 
