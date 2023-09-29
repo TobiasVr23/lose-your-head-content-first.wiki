@@ -3,8 +3,8 @@ De Visual Thinking website bestaat uit een Homepage, vanuit daar wordt je doorge
 
 Hier zijn de schetsen van de verschillende paginastructuren:
 
-<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/6760c6c1-3902-4f6d-9d5c-12b93a27d5c7" width=40% height=40%>
+<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/3fe0d32d-50f5-4da4-bbac-aa669d5e7106" width=40% height=40%>
 
-<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/5ce53cbd-5db0-4c9d-8be1-61671e81c9ef" width=40% height=40%>
+<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/cbc8850f-034c-4cf6-ad77-489bf417ebdd" width=40% height=40%>
 
-<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/269aee0b-09b8-4b66-bc39-81cefb9378d0" width=40% height=40%>
+<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/57f3a499-1422-4495-a63f-ad0f1cd6608b" width=40% height=40%>
