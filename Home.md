@@ -8,3 +8,10 @@ Hier zijn de schetsen van de verschillende paginastructuren:
 <img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/cbc8850f-034c-4cf6-ad77-489bf417ebdd" width=40% height=40%>
 
 <img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/57f3a499-1422-4495-a63f-ad0f1cd6608b" width=40% height=40%>
+
+
+## Data model
+
+Hier het datamodel van deze paginastructuren:
+
+<img src= "https://github.com/TobiasVr23/lose-your-head-content-first/assets/112855854/1281c752-74f7-4315-a72b-84c83818527a" width=40% height=40%>
